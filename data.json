@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-21T04:06:29.328816Z",
-    "global_risk_score": 42.0,
+    "timestamp": "2026-12-21T12:36:41.289641Z",
+    "global_risk_score": 44.0,
     "status": "STABLE",
     "history": [
         {
@@ -121,7 +121,7 @@
         },
         {
             "date": "12-21",
-            "score": 42.0
+            "score": 44.0
         }
     ],
     "map_data": {
@@ -154,7 +154,9 @@
     },
     "headlines": [
         "OSINT REPORT: ‏השגריר הרוסי באיראן יחידות שנייה ושלישית של תחנת הכוח בושהר...",
-        "OSINT REPORT: מיצר הורמוזשוב משמרות המהפכה תקפו מיכליתאבו צאלח הדסק הערביh..."
+        "OSINT REPORT: דובר משמרות המהפכה האיראנים :* בקרוב נשבור את המצור באמצעות ...",
+        "OSINT REPORT: מיצר הורמוזשוב משמרות המהפכה תקפו מיכליתאבו צאלח הדסק הערביh...",
+        "OSINT REPORT: תכירו את מדבקת ה-nfc של connecteamהעובדים מצמידים את הטלפון ..."
     ],
     "indicators": [
         {
@@ -169,7 +171,7 @@
         },
         {
             "name": "Middle East OSINT (Telegram)",
-            "score": 50,
+            "score": 60,
             "weight": 20
         },
         {
