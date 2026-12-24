@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-24T12:16:10.141312Z",
-    "global_risk_score": 42.0,
+    "timestamp": "2026-12-24T19:24:38.248038Z",
+    "global_risk_score": 44.0,
     "status": "STABLE",
     "history": [
         {
@@ -121,7 +121,7 @@
         },
         {
             "date": "12-24",
-            "score": 42.0
+            "score": 44.0
         }
     ],
     "map_data": {
@@ -153,6 +153,7 @@
         "US": 1
     },
     "headlines": [
+        "OSINT REPORT: עיראק: שני כלי רכב הותקפו מהאוויר בג'רף א-צח'ר מעוז מילצית ג...",
         "OSINT REPORT: מיצר הורמוזשוב משמרות המהפכה תקפו מיכליתאבו צאלח הדסק הערביh...",
         "OSINT REPORT: ‏השגריר הרוסי באיראן יחידות שנייה ושלישית של תחנת הכוח בושהר..."
     ],
@@ -169,7 +170,7 @@
         },
         {
             "name": "Middle East OSINT (Telegram)",
-            "score": 50,
+            "score": 60,
             "weight": 20
         },
         {
